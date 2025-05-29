@@ -47,8 +47,8 @@
       },
       "response_url": null,
       "sort_point_distance": null,
-      "published_at": "2025-05-26T11:32:51+0300",
-      "created_at": "2025-05-26T11:32:51+0300",
+      "published_at": "2025-05-29T11:32:51+0300",
+      "created_at": "2025-05-29T11:32:51+0300",
       "archived": false,
       "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120968253",
       "show_logo_in_search": null,
@@ -115,6 +115,434 @@
       "experience": {
         "id": "noExperience",
         "name": "Нет опыта"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "121137287",
+      "premium": false,
+      "name": "Аналитик данных (SQL)",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": {
+        "from": 180000,
+        "to": 206000,
+        "currency": "RUR",
+        "gross": false
+      },
+      "salary_range": {
+        "from": 180000,
+        "to": 206000,
+        "currency": "RUR",
+        "gross": false,
+        "mode": {
+          "id": "MONTH",
+          "name": "За месяц"
+        },
+        "frequency": null
+      },
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": null,
+        "street": null,
+        "building": null,
+        "lat": null,
+        "lng": null,
+        "description": null,
+        "raw": null,
+        "metro": {
+          "station_name": "Лужники",
+          "line_name": "МЦК",
+          "station_id": "95.535",
+          "line_id": "95",
+          "lat": 55.720278,
+          "lng": 37.563056
+        },
+        "metro_stations": [
+          {
+            "station_name": "Лужники",
+            "line_name": "МЦК",
+            "station_id": "95.535",
+            "line_id": "95",
+            "lat": 55.720278,
+            "lng": 37.563056
+          },
+          {
+            "station_name": "Спортивная",
+            "line_name": "Сокольническая",
+            "station_id": "1.135",
+            "line_id": "1",
+            "lat": 55.722388,
+            "lng": 37.562041
+          }
+        ],
+        "id": "1651801"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-29T16:17:53+0300",
+      "created_at": "2025-05-29T16:17:53+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121137287",
+      "show_logo_in_search": null,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/121137287?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121137287",
+      "relations": [],
+      "employer": {
+        "id": "3536900",
+        "name": "Платформа ОФД",
+        "url": "https://api.hh.ru/employers/3536900",
+        "alternate_url": "https://hh.ru/employer/3536900",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/553999.jpg",
+          "90": "https://img.hhcdn.ru/employer-logo/2657469.jpeg",
+          "240": "https://img.hhcdn.ru/employer-logo/2657470.jpeg"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=3536900",
+        "accredited_it_employer": true,
+        "employer_rating": {
+          "total_rating": "4.9",
+          "reviews_count": 33
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "От 2 лет занимаешься анализом данных. Уверенно знаешь Excel и SQL (join, оконки, вложенные запросы). Плюсом будет: Jira, spark, python...",
+        "responsibility": "Анализ расхождения данных, определение репрезентативности выборки для анализа. Локализация ошибок совместно с <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext> / <highlighttext>Data</highlighttext> Engineers. Постановка и проработка исследовательских..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "10",
+          "name": "Аналитик"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "121129996",
+      "premium": false,
+      "name": "Data scientist",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": null,
+      "salary_range": null,
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Замоскворецкая линия",
+        "building": "метро Войковская",
+        "lat": 55.818923,
+        "lng": 37.497791,
+        "description": null,
+        "raw": "Москва, Замоскворецкая линия, метро Войковская",
+        "metro": {
+          "station_name": "Войковская",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.30",
+          "line_id": "2",
+          "lat": 55.818923,
+          "lng": 37.497791
+        },
+        "metro_stations": [
+          {
+            "station_name": "Войковская",
+            "line_name": "Замоскворецкая",
+            "station_id": "2.30",
+            "line_id": "2",
+            "lat": 55.818923,
+            "lng": 37.497791
+          }
+        ],
+        "id": "867575"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-29T14:24:10+0300",
+      "created_at": "2025-05-29T14:24:10+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121129996",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/121129996?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121129996",
+      "relations": [],
+      "employer": {
+        "id": "4394",
+        "name": "АО «ОТП Банк» (JSC «OTP Bank»)",
+        "url": "https://api.hh.ru/employers/4394",
+        "alternate_url": "https://hh.ru/employer/4394",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/1193757.png",
+          "90": "https://img.hhcdn.ru/employer-logo/6395485.png",
+          "240": "https://img.hhcdn.ru/employer-logo/6395486.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4394",
+        "accredited_it_employer": false,
+        "employer_rating": {
+          "total_rating": "3.6",
+          "reviews_count": 2581
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Опыт разработки и продуктивизации моделей машинного обучения от 3- лет. Приветствуется опыт в сфере розничного кредитования (риски, CRM). ",
+        "responsibility": "Аналитика: Python ML stack, Python NLP stack, JupyterLab. Внедрение и разработка: Docker, BitBucket, MLFlow, Dagster, VSCode, Teamcity, Nexus. "
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "HYBRID",
+          "name": "Гибрид"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "165",
+          "name": "Дата-сайентист"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "121129337",
+      "premium": false,
+      "name": "Data Scientist",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": null,
+      "salary_range": null,
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Поклонная улица",
+        "building": "3",
+        "lat": 55.736179,
+        "lng": 37.533194,
+        "description": null,
+        "raw": "Москва, Поклонная улица, 3",
+        "metro": {
+          "station_name": "Кутузовская",
+          "line_name": "Филевская",
+          "station_id": "4.73",
+          "line_id": "4",
+          "lat": 55.740544,
+          "lng": 37.5341
+        },
+        "metro_stations": [
+          {
+            "station_name": "Кутузовская",
+            "line_name": "Филевская",
+            "station_id": "4.73",
+            "line_id": "4",
+            "lat": 55.740544,
+            "lng": 37.5341
+          },
+          {
+            "station_name": "Кутузовская",
+            "line_name": "МЦК",
+            "station_id": "95.536",
+            "line_id": "95",
+            "lat": 55.740833,
+            "lng": 37.533333
+          }
+        ],
+        "id": "6995398"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-29T14:12:31+0300",
+      "created_at": "2025-05-29T14:12:31+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121129337",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/121129337?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121129337",
+      "relations": [],
+      "employer": {
+        "id": "4315301",
+        "name": "СберСпасибо",
+        "url": "https://api.hh.ru/employers/4315301",
+        "alternate_url": "https://hh.ru/employer/4315301",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/842133.png",
+          "90": "https://img.hhcdn.ru/employer-logo/3809407.png",
+          "240": "https://img.hhcdn.ru/employer-logo/3809408.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4315301",
+        "accredited_it_employer": false,
+        "employer_rating": {
+          "total_rating": "4",
+          "reviews_count": 29
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Строить ML моделей на основе различных данных: табличные, графовые, NLP, GEO, последовательности событий (кликстрим, транзакции и т.д.). ",
+        "responsibility": "...производительности DS и улучшения качества кода в промышленной среде. Выдвигать <highlighttext>data</highlighttext>-driven гипотезы/предложения для запуска новых механик, а также..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "165",
+          "name": "Дата-сайентист"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
       },
       "employment": {
         "id": "full",
@@ -451,9 +879,9 @@
       "adv_context": null
     },
     {
-      "id": "120895716",
+      "id": "121109107",
       "premium": false,
-      "name": "Data Scientist",
+      "name": "Data scientist ML",
       "department": null,
       "has_test": false,
       "response_letter_required": false,
@@ -468,88 +896,49 @@
         "id": "open",
         "name": "Открытая"
       },
-      "address": {
-        "city": "Москва",
-        "street": "3-я улица Ямского Поля",
-        "building": "2к3",
-        "lat": 55.781782,
-        "lng": 37.581873,
-        "description": null,
-        "raw": "Москва, 3-я улица Ямского Поля, 2к3",
-        "metro": {
-          "station_name": "Белорусская",
-          "line_name": "Замоскворецкая",
-          "station_id": "2.19",
-          "line_id": "2",
-          "lat": 55.777439,
-          "lng": 37.582107
-        },
-        "metro_stations": [
-          {
-            "station_name": "Белорусская",
-            "line_name": "Замоскворецкая",
-            "station_id": "2.19",
-            "line_id": "2",
-            "lat": 55.777439,
-            "lng": 37.582107
-          },
-          {
-            "station_name": "Белорусская",
-            "line_name": "Кольцевая",
-            "station_id": "5.20",
-            "line_id": "5",
-            "lat": 55.775179,
-            "lng": 37.582303
-          },
-          {
-            "station_name": "Белорусская",
-            "line_name": "МЦД-1",
-            "station_id": "131.700",
-            "line_id": "131",
-            "lat": 55.775179,
-            "lng": 37.582303
-          }
-        ],
-        "id": "5022648"
-      },
+      "address": null,
       "response_url": null,
       "sort_point_distance": null,
-      "published_at": "2025-05-26T10:04:17+0300",
-      "created_at": "2025-05-26T10:04:17+0300",
+      "published_at": "2025-05-29T09:07:03+0300",
+      "created_at": "2025-05-29T09:07:03+0300",
       "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120895716",
-      "show_logo_in_search": null,
-      "show_contacts": true,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121109107",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
+      "show_contacts": false,
       "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120895716?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120895716",
+      "url": "https://api.hh.ru/vacancies/121109107?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121109107",
       "relations": [],
       "employer": {
-        "id": "5125017",
-        "name": "МПС софт",
-        "url": "https://api.hh.ru/employers/5125017",
-        "alternate_url": "https://hh.ru/employer/5125017",
+        "id": "2748",
+        "name": "Ростелеком",
+        "url": "https://api.hh.ru/employers/2748",
+        "alternate_url": "https://hh.ru/employer/2748",
         "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/915941.png",
-          "90": "https://img.hhcdn.ru/employer-logo/4104443.png",
-          "240": "https://img.hhcdn.ru/employer-logo/4104444.png"
+          "original": "https://img.hhcdn.ru/employer-logo-original/592930.jpg",
+          "90": "https://img.hhcdn.ru/employer-logo/2812975.jpeg",
+          "240": "https://img.hhcdn.ru/employer-logo/2812976.jpeg"
         },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5125017",
-        "accredited_it_employer": true,
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2748",
+        "accredited_it_employer": false,
         "employer_rating": {
-          "total_rating": "4.6",
-          "reviews_count": 3
+          "total_rating": "3.6",
+          "reviews_count": 11581
         },
         "trusted": true
       },
       "snippet": {
-        "requirement": "Высшее техническое образование (предпочтительно в области машиностроения/прикладная математика/физика). Опыт работы в <highlighttext>Data</highlighttext> Science от 2 лет. ",
-        "responsibility": "Разработкой предиктивных моделей для оптимизации технологических процессов. Анализом производственных данных и выявление ключевых факторов эффективности. Созданием моделей прогнозирования состояния оборудования..."
+        "requirement": "Опыт работы в роли <highlighttext>Data</highlighttext> <highlighttext>scientist</highlighttext> от 2 лет. Уверенные знания Python и SQL. Хороший мат. аппарат (мат. ",
+        "responsibility": "Построение МL-моделей для задач сокращения оттока клиентов и рекомендательных сервисов для продаж. Постановка готовых моделей на регламент. "
       },
       "contacts": null,
       "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
+        "id": "remote",
+        "name": "Удаленная работа"
       },
       "working_days": [],
       "working_time_intervals": [],
@@ -558,8 +947,8 @@
       "fly_in_fly_out_duration": [],
       "work_format": [
         {
-          "id": "HYBRID",
-          "name": "Гибрид"
+          "id": "REMOTE",
+          "name": "Удалённо"
         }
       ],
       "working_hours": [
@@ -661,6 +1050,155 @@
         {
           "id": "ON_SITE",
           "name": "На месте работодателя"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "165",
+          "name": "Дата-сайентист"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "120895716",
+      "premium": false,
+      "name": "Data Scientist",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": null,
+      "salary_range": null,
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Москва",
+        "street": "3-я улица Ямского Поля",
+        "building": "2к3",
+        "lat": 55.781782,
+        "lng": 37.581873,
+        "description": null,
+        "raw": "Москва, 3-я улица Ямского Поля, 2к3",
+        "metro": {
+          "station_name": "Белорусская",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.19",
+          "line_id": "2",
+          "lat": 55.777439,
+          "lng": 37.582107
+        },
+        "metro_stations": [
+          {
+            "station_name": "Белорусская",
+            "line_name": "Замоскворецкая",
+            "station_id": "2.19",
+            "line_id": "2",
+            "lat": 55.777439,
+            "lng": 37.582107
+          },
+          {
+            "station_name": "Белорусская",
+            "line_name": "Кольцевая",
+            "station_id": "5.20",
+            "line_id": "5",
+            "lat": 55.775179,
+            "lng": 37.582303
+          },
+          {
+            "station_name": "Белорусская",
+            "line_name": "МЦД-1",
+            "station_id": "131.700",
+            "line_id": "131",
+            "lat": 55.775179,
+            "lng": 37.582303
+          }
+        ],
+        "id": "5022648"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-29T10:04:17+0300",
+      "created_at": "2025-05-29T10:04:17+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120895716",
+      "show_logo_in_search": null,
+      "show_contacts": true,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/120895716?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/120895716",
+      "relations": [],
+      "employer": {
+        "id": "5125017",
+        "name": "МПС софт",
+        "url": "https://api.hh.ru/employers/5125017",
+        "alternate_url": "https://hh.ru/employer/5125017",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/915941.png",
+          "90": "https://img.hhcdn.ru/employer-logo/4104443.png",
+          "240": "https://img.hhcdn.ru/employer-logo/4104444.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5125017",
+        "accredited_it_employer": true,
+        "employer_rating": {
+          "total_rating": "4.6",
+          "reviews_count": 3
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Высшее техническое образование (предпочтительно в области машиностроения/прикладная математика/физика). Опыт работы в <highlighttext>Data</highlighttext> Science от 2 лет. ",
+        "responsibility": "Разработкой предиктивных моделей для оптимизации технологических процессов. Анализом производственных данных и выявление ключевых факторов эффективности. Созданием моделей прогнозирования состояния оборудования..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "HYBRID",
+          "name": "Гибрид"
         }
       ],
       "working_hours": [
@@ -830,116 +1368,73 @@
       "adv_context": null
     },
     {
-      "id": "120836989",
+      "id": "120966179",
       "premium": false,
-      "name": "Backend-разработчик middle",
+      "name": "Data Scientist (команда Growth)",
       "department": null,
-      "has_test": true,
+      "has_test": false,
       "response_letter_required": false,
       "area": {
         "id": "1",
         "name": "Москва",
         "url": "https://api.hh.ru/areas/1"
       },
-      "salary": {
-        "from": 120000,
-        "to": null,
-        "currency": "RUR",
-        "gross": true
-      },
-      "salary_range": {
-        "from": 120000,
-        "to": null,
-        "currency": "RUR",
-        "gross": true,
-        "mode": {
-          "id": "MONTH",
-          "name": "За месяц"
-        },
-        "frequency": null
-      },
+      "salary": null,
+      "salary_range": null,
       "type": {
         "id": "open",
         "name": "Открытая"
       },
-      "address": {
-        "city": "Москва",
-        "street": "улица Земляной Вал",
-        "building": "9",
-        "lat": 55.76169,
-        "lng": 37.658536,
-        "description": null,
-        "raw": "Москва, улица Земляной Вал, 9",
-        "metro": {
-          "station_name": "Курская",
-          "line_name": "Арбатско-Покровская",
-          "station_id": "3.70",
-          "line_id": "3",
-          "lat": 55.758564,
-          "lng": 37.659039
-        },
-        "metro_stations": [
-          {
-            "station_name": "Курская",
-            "line_name": "Арбатско-Покровская",
-            "station_id": "3.70",
-            "line_id": "3",
-            "lat": 55.758564,
-            "lng": 37.659039
-          }
-        ],
-        "id": "11961888"
-      },
+      "address": null,
       "response_url": null,
       "sort_point_distance": null,
-      "published_at": "2025-05-21T19:38:19+0300",
-      "created_at": "2025-05-21T19:38:19+0300",
+      "published_at": "2025-05-29T11:12:16+0300",
+      "created_at": "2025-05-29T11:12:16+0300",
       "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120836989",
-      "show_logo_in_search": null,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120966179",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
       "show_contacts": false,
       "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120836989?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120836989",
+      "url": "https://api.hh.ru/vacancies/120966179?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/120966179",
       "relations": [],
       "employer": {
-        "id": "8934975",
-        "name": "ВИАВЕЙ",
-        "url": "https://api.hh.ru/employers/8934975",
-        "alternate_url": "https://hh.ru/employer/8934975",
+        "id": "2136954",
+        "name": "Домклик",
+        "url": "https://api.hh.ru/employers/2136954",
+        "alternate_url": "https://hh.ru/employer/2136954",
         "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1225640.png",
-          "90": "https://img.hhcdn.ru/employer-logo/6523001.png",
-          "240": "https://img.hhcdn.ru/employer-logo/6523002.png"
+          "original": "https://img.hhcdn.ru/employer-logo-original/1327463.jpg",
+          "90": "https://img.hhcdn.ru/employer-logo/6929874.jpeg",
+          "240": "https://img.hhcdn.ru/employer-logo/6929875.jpeg"
         },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=8934975",
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2136954",
         "accredited_it_employer": true,
         "employer_rating": {
-          "total_rating": "3.6",
-          "reviews_count": 2
+          "total_rating": "4.3",
+          "reviews_count": 113
         },
         "trusted": true
       },
       "snippet": {
-        "requirement": "уверенное знание Python 3.8+ (middle). -понимание конкурентного и/или параллельного кода (asyncio, multiprocessing, multithreading). -знание одного из фреймворков...",
-        "responsibility": "обучение, тестирование и дообучение ML-моделей. - оптимизация производительности ML-пайплайнов. - <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>: анализ данных для обучения моделей. - описание плана тестирования..."
+        "requirement": "Практический DS-опыт (от 2 лет). Опыт полного цикла решения ML задачи: предобработка данных, выбор алгоритмов и тюнинг их параметров...",
+        "responsibility": "Работу в аккредитованной IT компании. #DS #hybrid #remote."
       },
       "contacts": null,
       "schedule": {
-        "id": "remote",
-        "name": "Удаленная работа"
+        "id": "fullDay",
+        "name": "Полный день"
       },
       "working_days": [],
       "working_time_intervals": [],
       "working_time_modes": [],
       "accept_temporary": false,
       "fly_in_fly_out_duration": [],
-      "work_format": [
-        {
-          "id": "REMOTE",
-          "name": "Удалённо"
-        }
-      ],
+      "work_format": [],
       "working_hours": [
         {
           "id": "HOURS_8",
@@ -955,8 +1450,8 @@
       "night_shifts": false,
       "professional_roles": [
         {
-          "id": "96",
-          "name": "Программист, разработчик"
+          "id": "165",
+          "name": "Дата-сайентист"
         }
       ],
       "accept_incomplete_resumes": false,
@@ -1056,8 +1551,8 @@
       },
       "response_url": null,
       "sort_point_distance": null,
-      "published_at": "2025-05-26T10:31:32+0300",
-      "created_at": "2025-05-26T10:31:32+0300",
+      "published_at": "2025-05-29T10:31:32+0300",
+      "created_at": "2025-05-29T10:31:32+0300",
       "archived": false,
       "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120962486",
       "show_logo_in_search": null,
@@ -1127,746 +1622,6 @@
       "experience": {
         "id": "between1And3",
         "name": "От 1 года до 3 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120966179",
-      "premium": false,
-      "name": "Data Scientist (команда Growth)",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-26T11:12:16+0300",
-      "created_at": "2025-05-26T11:12:16+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120966179",
-      "branding": {
-        "type": "MAKEUP",
-        "tariff": null
-      },
-      "show_logo_in_search": true,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120966179?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120966179",
-      "relations": [],
-      "employer": {
-        "id": "2136954",
-        "name": "Домклик",
-        "url": "https://api.hh.ru/employers/2136954",
-        "alternate_url": "https://hh.ru/employer/2136954",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1327463.jpg",
-          "90": "https://img.hhcdn.ru/employer-logo/6929874.jpeg",
-          "240": "https://img.hhcdn.ru/employer-logo/6929875.jpeg"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2136954",
-        "accredited_it_employer": true,
-        "employer_rating": {
-          "total_rating": "4.3",
-          "reviews_count": 113
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Практический DS-опыт (от 2 лет). Опыт полного цикла решения ML задачи: предобработка данных, выбор алгоритмов и тюнинг их параметров...",
-        "responsibility": "Работу в аккредитованной IT компании. #DS #hybrid #remote."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "between1And3",
-        "name": "От 1 года до 3 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120751652",
-      "premium": false,
-      "name": "Data Scientist",
-      "department": {
-        "id": "23817-23817-it",
-        "name": "Народный банк Казахстана. IT"
-      },
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "160",
-        "name": "Алматы",
-        "url": "https://api.hh.ru/areas/160"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-20T11:00:09+0300",
-      "created_at": "2025-05-20T11:00:09+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120751652",
-      "show_logo_in_search": null,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120751652?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120751652",
-      "relations": [],
-      "employer": {
-        "id": "23817",
-        "name": "Народный банк Казахстана",
-        "url": "https://api.hh.ru/employers/23817",
-        "alternate_url": "https://hh.ru/employer/23817",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1223142.png",
-          "90": "https://img.hhcdn.ru/employer-logo/6513009.png",
-          "240": "https://img.hhcdn.ru/employer-logo/6513010.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=23817",
-        "accredited_it_employer": false,
-        "employer_rating": {
-          "total_rating": "3.9",
-          "reviews_count": 176
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Высшее образование в области финансов, математики, ИТ или анализа данных. Опыт работы <highlighttext>Data</highlighttext> Analyst, <highlighttext>Data</highlighttext> <highlighttext>Scientist</highlighttext>, ML от 2 лет...",
-        "responsibility": "Комплексный анализ продуктов, операций и бизнес-процессов, выявление закономерностей и потенциальных рисков. Разработка и внедрение аналитических моделей для мониторинга и..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "70",
-          "name": "Менеджер по продажам, менеджер по работе с клиентами"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "noExperience",
-        "name": "Нет опыта"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120338244",
-      "premium": false,
-      "name": "ML Engineer/Data Scientist",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "146",
-        "name": "Сербия",
-        "url": "https://api.hh.ru/areas/146"
-      },
-      "salary": {
-        "from": 4000,
-        "to": 8000,
-        "currency": "USD",
-        "gross": true
-      },
-      "salary_range": {
-        "from": 4000,
-        "to": 8000,
-        "currency": "USD",
-        "gross": true,
-        "mode": {
-          "id": "MONTH",
-          "name": "За месяц"
-        },
-        "frequency": {
-          "id": "MONTHLY",
-          "name": "Раз в месяц"
-        }
-      },
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-07T19:30:14+0300",
-      "created_at": "2025-05-07T19:30:14+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120338244",
-      "show_logo_in_search": null,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120338244?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120338244",
-      "relations": [],
-      "employer": {
-        "id": "5237890",
-        "name": "Adapty",
-        "url": "https://api.hh.ru/employers/5237890",
-        "alternate_url": "https://hh.ru/employer/5237890",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/835364.png",
-          "90": "https://img.hhcdn.ru/employer-logo/3782339.png",
-          "240": "https://img.hhcdn.ru/employer-logo/3782340.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5237890",
-        "accredited_it_employer": false,
-        "employer_rating": null,
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Высокий уровень знаний по математике, статистике и теории вероятности . Опыт разработки и внедрения ML-моделей, особенно связанных с прогнозированием доходов. ",
-        "responsibility": "Разрабатывать и внедрять ML-модели для прогнозирования доходов и LTV. Улучшать инструменты A/B тестирования, чтобы быстрее находить работающие стратегии. "
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "remote",
-        "name": "Удаленная работа"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [
-        {
-          "id": "REMOTE",
-          "name": "Удалённо"
-        }
-      ],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "moreThan6",
-        "name": "Более 6 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120803675",
-      "premium": false,
-      "name": "Data Scientist",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": {
-        "city": "Москва",
-        "street": "Люсиновская улица",
-        "building": "36с1",
-        "lat": 55.723328,
-        "lng": 37.62122,
-        "description": null,
-        "raw": "Москва, Люсиновская улица, 36с1",
-        "metro": null,
-        "metro_stations": [],
-        "id": "13764265"
-      },
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-21T10:38:50+0300",
-      "created_at": "2025-05-21T10:38:50+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120803675",
-      "show_logo_in_search": null,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120803675?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120803675",
-      "relations": [],
-      "employer": {
-        "id": "4809508",
-        "name": "Lens Consulting",
-        "url": "https://api.hh.ru/employers/4809508",
-        "alternate_url": "https://hh.ru/employer/4809508",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/796019.png",
-          "90": "https://img.hhcdn.ru/employer-logo/3624963.png",
-          "240": "https://img.hhcdn.ru/employer-logo/3624964.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4809508",
-        "accredited_it_employer": false,
-        "employer_rating": null,
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Опыт работы в роли <highlighttext>Data</highlighttext> <highlighttext>Scientist</highlighttext> от 1 года. Владение Python (pandas, NumPy, scikit-learn) и опыт разработки на нем...",
-        "responsibility": "Разработка моделей машинного обучения для прогнозирования рыночных уровней вознаграждения. Создание алгоритмов классификации должностей. NLP-анализ описаний должностей. Построение интерактивных дашбордов..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [
-        {
-          "id": "HYBRID",
-          "name": "Гибрид"
-        }
-      ],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "between1And3",
-        "name": "От 1 года до 3 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120986075",
-      "premium": false,
-      "name": "Data Scientist",
-      "department": {
-        "id": "4880-4880-tech",
-        "name": "Детский мир. ДМ-тех"
-      },
-      "has_test": true,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": {
-        "city": "Москва",
-        "street": "3-й Нижнелихоборский проезд",
-        "building": "3с6",
-        "lat": 55.84675,
-        "lng": 37.564006,
-        "description": null,
-        "raw": "Москва, 3-й Нижнелихоборский проезд, 3с6",
-        "metro": {
-          "station_name": "Окружная",
-          "line_name": "Люблинско-Дмитровская",
-          "station_id": "10.596",
-          "line_id": "10",
-          "lat": 55.848889,
-          "lng": 37.571111
-        },
-        "metro_stations": [
-          {
-            "station_name": "Окружная",
-            "line_name": "Люблинско-Дмитровская",
-            "station_id": "10.596",
-            "line_id": "10",
-            "lat": 55.848889,
-            "lng": 37.571111
-          },
-          {
-            "station_name": "Окружная",
-            "line_name": "МЦК",
-            "station_id": "95.515",
-            "line_id": "95",
-            "lat": 55.848889,
-            "lng": 37.571111
-          },
-          {
-            "station_name": "Окружная",
-            "line_name": "МЦД-1",
-            "station_id": "131.697",
-            "line_id": "131",
-            "lat": 55.848889,
-            "lng": 37.571111
-          },
-          {
-            "station_name": "Петровско-Разумовская",
-            "line_name": "Серпуховско-Тимирязевская",
-            "station_id": "9.108",
-            "line_id": "9",
-            "lat": 55.836565,
-            "lng": 37.575512
-          }
-        ],
-        "id": "769128"
-      },
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-26T15:15:04+0300",
-      "created_at": "2025-05-26T15:15:04+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120986075",
-      "branding": {
-        "type": "MAKEUP",
-        "tariff": null
-      },
-      "show_logo_in_search": true,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120986075?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120986075",
-      "relations": [],
-      "employer": {
-        "id": "4880",
-        "name": "Детский мир",
-        "url": "https://api.hh.ru/employers/4880",
-        "alternate_url": "https://hh.ru/employer/4880",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1408377.png",
-          "90": "https://img.hhcdn.ru/employer-logo/7253168.png",
-          "240": "https://img.hhcdn.ru/employer-logo/7253169.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4880",
-        "accredited_it_employer": false,
-        "employer_rating": {
-          "total_rating": "3.5",
-          "reviews_count": 4761
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Уверенное владение знаниями о работе и создании рекомендательных систем. Релевантный опыт работы от 3 лет. Уверенные знания и применение методов...",
-        "responsibility": "Запрос, подготовка и анализ данных. Построение и совершенствование моделей машинного обучения. Еженедельный анализ промо-кампаний до и после их внедрения..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [
-        {
-          "id": "HYBRID",
-          "name": "Гибрид"
-        }
-      ],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "between3And6",
-        "name": "От 3 до 6 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120872744",
-      "premium": false,
-      "name": "Аналитик (AI проекты)",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": {
-        "city": "Москва",
-        "street": "проспект Андропова",
-        "building": "10",
-        "lat": 55.694139,
-        "lng": 37.665677,
-        "description": null,
-        "raw": "Москва, проспект Андропова, 10",
-        "metro": {
-          "station_name": "Технопарк",
-          "line_name": "Замоскворецкая",
-          "station_id": "2.512",
-          "line_id": "2",
-          "lat": 55.695,
-          "lng": 37.664167
-        },
-        "metro_stations": [
-          {
-            "station_name": "Технопарк",
-            "line_name": "Замоскворецкая",
-            "station_id": "2.512",
-            "line_id": "2",
-            "lat": 55.695,
-            "lng": 37.664167
-          }
-        ],
-        "id": "16029444"
-      },
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-22T15:07:31+0300",
-      "created_at": "2025-05-22T15:07:31+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120872744",
-      "branding": {
-        "type": "MAKEUP",
-        "tariff": null
-      },
-      "show_logo_in_search": true,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120872744?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120872744",
-      "relations": [],
-      "employer": {
-        "id": "1959252",
-        "name": "СберЗдоровье",
-        "url": "https://api.hh.ru/employers/1959252",
-        "alternate_url": "https://hh.ru/employer/1959252",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/746685.png",
-          "90": "https://img.hhcdn.ru/employer-logo/3427701.png",
-          "240": "https://img.hhcdn.ru/employer-logo/3427702.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1959252",
-        "accredited_it_employer": true,
-        "employer_rating": {
-          "total_rating": "4.2",
-          "reviews_count": 250
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Выпускники/студенты последний курсов математических/технических ВУЗов. Аналитические способности и системное мышление. Мы ищем кандидата, обладающего аналитическими способностями и системным...",
-        "responsibility": "Аналитическое сопровождение <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>. Вы будете играть значимую роль в поддержке команды <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>, задавая вектор развития. Работа с аналитическими..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "156",
-          "name": "BI-аналитик, аналитик данных"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "noExperience",
-        "name": "Нет опыта"
       },
       "employment": {
         "id": "full",
@@ -2051,6 +1806,648 @@
       "adv_context": null
     },
     {
+      "id": "120836989",
+      "premium": false,
+      "name": "Backend-разработчик middle",
+      "department": null,
+      "has_test": true,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": {
+        "from": 120000,
+        "to": null,
+        "currency": "RUR",
+        "gross": true
+      },
+      "salary_range": {
+        "from": 120000,
+        "to": null,
+        "currency": "RUR",
+        "gross": true,
+        "mode": {
+          "id": "MONTH",
+          "name": "За месяц"
+        },
+        "frequency": null
+      },
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Москва",
+        "street": "улица Земляной Вал",
+        "building": "9",
+        "lat": 55.76169,
+        "lng": 37.658536,
+        "description": null,
+        "raw": "Москва, улица Земляной Вал, 9",
+        "metro": {
+          "station_name": "Курская",
+          "line_name": "Арбатско-Покровская",
+          "station_id": "3.70",
+          "line_id": "3",
+          "lat": 55.758564,
+          "lng": 37.659039
+        },
+        "metro_stations": [
+          {
+            "station_name": "Курская",
+            "line_name": "Арбатско-Покровская",
+            "station_id": "3.70",
+            "line_id": "3",
+            "lat": 55.758564,
+            "lng": 37.659039
+          }
+        ],
+        "id": "11961888"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-21T19:38:19+0300",
+      "created_at": "2025-05-21T19:38:19+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120836989",
+      "show_logo_in_search": null,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/120836989?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/120836989",
+      "relations": [],
+      "employer": {
+        "id": "8934975",
+        "name": "ВИАВЕЙ",
+        "url": "https://api.hh.ru/employers/8934975",
+        "alternate_url": "https://hh.ru/employer/8934975",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/1225640.png",
+          "90": "https://img.hhcdn.ru/employer-logo/6523001.png",
+          "240": "https://img.hhcdn.ru/employer-logo/6523002.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=8934975",
+        "accredited_it_employer": true,
+        "employer_rating": {
+          "total_rating": "3.6",
+          "reviews_count": 2
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "уверенное знание Python 3.8+ (middle). -понимание конкурентного и/или параллельного кода (asyncio, multiprocessing, multithreading). -знание одного из фреймворков...",
+        "responsibility": "обучение, тестирование и дообучение ML-моделей. - оптимизация производительности ML-пайплайнов. - <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>: анализ данных для обучения моделей. - описание плана тестирования..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "remote",
+        "name": "Удаленная работа"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "REMOTE",
+          "name": "Удалённо"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "96",
+          "name": "Программист, разработчик"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "120338244",
+      "premium": false,
+      "name": "ML Engineer/Data Scientist",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "146",
+        "name": "Сербия",
+        "url": "https://api.hh.ru/areas/146"
+      },
+      "salary": {
+        "from": 4000,
+        "to": 8000,
+        "currency": "USD",
+        "gross": true
+      },
+      "salary_range": {
+        "from": 4000,
+        "to": 8000,
+        "currency": "USD",
+        "gross": true,
+        "mode": {
+          "id": "MONTH",
+          "name": "За месяц"
+        },
+        "frequency": {
+          "id": "MONTHLY",
+          "name": "Раз в месяц"
+        }
+      },
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": null,
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-07T19:30:14+0300",
+      "created_at": "2025-05-07T19:30:14+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120338244",
+      "show_logo_in_search": null,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/120338244?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/120338244",
+      "relations": [],
+      "employer": {
+        "id": "5237890",
+        "name": "Adapty",
+        "url": "https://api.hh.ru/employers/5237890",
+        "alternate_url": "https://hh.ru/employer/5237890",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/835364.png",
+          "90": "https://img.hhcdn.ru/employer-logo/3782339.png",
+          "240": "https://img.hhcdn.ru/employer-logo/3782340.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5237890",
+        "accredited_it_employer": false,
+        "employer_rating": null,
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Высокий уровень знаний по математике, статистике и теории вероятности . Опыт разработки и внедрения ML-моделей, особенно связанных с прогнозированием доходов. ",
+        "responsibility": "Разрабатывать и внедрять ML-модели для прогнозирования доходов и LTV. Улучшать инструменты A/B тестирования, чтобы быстрее находить работающие стратегии. "
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "remote",
+        "name": "Удаленная работа"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "REMOTE",
+          "name": "Удалённо"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "165",
+          "name": "Дата-сайентист"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "moreThan6",
+        "name": "Более 6 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "121135356",
+      "premium": false,
+      "name": "Data Scientist Middle",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "4",
+        "name": "Новосибирск",
+        "url": "https://api.hh.ru/areas/4"
+      },
+      "salary": null,
+      "salary_range": null,
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": null,
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-29T15:52:08+0300",
+      "created_at": "2025-05-29T15:52:08+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121135356",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
+      "show_contacts": true,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/121135356?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121135356",
+      "relations": [],
+      "employer": {
+        "id": "3882733",
+        "name": "Финтех Айкью",
+        "url": "https://api.hh.ru/employers/3882733",
+        "alternate_url": "https://hh.ru/employer/3882733",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/1001724.png",
+          "90": "https://img.hhcdn.ru/employer-logo/5627676.png",
+          "240": "https://img.hhcdn.ru/employer-logo/5627677.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=3882733",
+        "accredited_it_employer": false,
+        "employer_rating": {
+          "total_rating": "4.8",
+          "reviews_count": 23
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Опыт работы в области <highlighttext>Data</highlighttext> Science от 2 лет, предпочтительно в финансовом секторе. Практический опыт полного цикла решения ML-задач...",
+        "responsibility": "Подготовка отчетов и визуализаций для представления результатов работы команде и руководству. Участие в развитии инфраструктурных решений для работы с <highlighttext>Data</highlighttext>..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "remote",
+        "name": "Удаленная работа"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "REMOTE",
+          "name": "Удалённо"
+        },
+        {
+          "id": "HYBRID",
+          "name": "Гибрид"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "165",
+          "name": "Дата-сайентист"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "120872744",
+      "premium": false,
+      "name": "Аналитик (AI проекты)",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "1",
+        "name": "Москва",
+        "url": "https://api.hh.ru/areas/1"
+      },
+      "salary": null,
+      "salary_range": null,
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Москва",
+        "street": "проспект Андропова",
+        "building": "10",
+        "lat": 55.694139,
+        "lng": 37.665677,
+        "description": null,
+        "raw": "Москва, проспект Андропова, 10",
+        "metro": {
+          "station_name": "Технопарк",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.512",
+          "line_id": "2",
+          "lat": 55.695,
+          "lng": 37.664167
+        },
+        "metro_stations": [
+          {
+            "station_name": "Технопарк",
+            "line_name": "Замоскворецкая",
+            "station_id": "2.512",
+            "line_id": "2",
+            "lat": 55.695,
+            "lng": 37.664167
+          }
+        ],
+        "id": "16029444"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-22T15:07:31+0300",
+      "created_at": "2025-05-22T15:07:31+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120872744",
+      "branding": {
+        "type": "MAKEUP",
+        "tariff": null
+      },
+      "show_logo_in_search": true,
+      "show_contacts": false,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/120872744?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/120872744",
+      "relations": [],
+      "employer": {
+        "id": "1959252",
+        "name": "СберЗдоровье",
+        "url": "https://api.hh.ru/employers/1959252",
+        "alternate_url": "https://hh.ru/employer/1959252",
+        "logo_urls": {
+          "original": "https://img.hhcdn.ru/employer-logo-original/746685.png",
+          "90": "https://img.hhcdn.ru/employer-logo/3427701.png",
+          "240": "https://img.hhcdn.ru/employer-logo/3427702.png"
+        },
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1959252",
+        "accredited_it_employer": true,
+        "employer_rating": {
+          "total_rating": "4.2",
+          "reviews_count": 250
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "Выпускники/студенты последний курсов математических/технических ВУЗов. Аналитические способности и системное мышление. Мы ищем кандидата, обладающего аналитическими способностями и системным...",
+        "responsibility": "Аналитическое сопровождение <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>. Вы будете играть значимую роль в поддержке команды <highlighttext>Data</highlighttext> <highlighttext>Scientists</highlighttext>, задавая вектор развития. Работа с аналитическими..."
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "156",
+          "name": "BI-аналитик, аналитик данных"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "noExperience",
+        "name": "Нет опыта"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
+      "id": "121087270",
+      "premium": false,
+      "name": "Руководитель управления аналитики данных и автоматизации бизнес-процессов",
+      "department": null,
+      "has_test": false,
+      "response_letter_required": false,
+      "area": {
+        "id": "53",
+        "name": "Краснодар",
+        "url": "https://api.hh.ru/areas/53"
+      },
+      "salary": {
+        "from": 200000,
+        "to": 250000,
+        "currency": "RUR",
+        "gross": true
+      },
+      "salary_range": {
+        "from": 200000,
+        "to": 250000,
+        "currency": "RUR",
+        "gross": true,
+        "mode": {
+          "id": "MONTH",
+          "name": "За месяц"
+        },
+        "frequency": null
+      },
+      "type": {
+        "id": "open",
+        "name": "Открытая"
+      },
+      "address": {
+        "city": "Краснодар",
+        "street": "Центральный внутригородской округ, микрорайон Центральный, Индустриальная улица",
+        "building": "68",
+        "lat": 45.009726,
+        "lng": 38.9605,
+        "description": null,
+        "raw": "Краснодар, Центральный внутригородской округ, микрорайон Центральный, Индустриальная улица, 68",
+        "metro": null,
+        "metro_stations": [],
+        "id": "17622275"
+      },
+      "response_url": null,
+      "sort_point_distance": null,
+      "published_at": "2025-05-28T14:42:17+0300",
+      "created_at": "2025-05-28T14:42:17+0300",
+      "archived": false,
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121087270",
+      "show_contacts": true,
+      "insider_interview": null,
+      "url": "https://api.hh.ru/vacancies/121087270?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121087270",
+      "relations": [],
+      "employer": {
+        "id": "11564085",
+        "name": "Управляющая Компания Эдисон Групп",
+        "url": "https://api.hh.ru/employers/11564085",
+        "alternate_url": "https://hh.ru/employer/11564085",
+        "logo_urls": null,
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=11564085",
+        "accredited_it_employer": false,
+        "employer_rating": {
+          "total_rating": "0",
+          "reviews_count": null
+        },
+        "trusted": true
+      },
+      "snippet": {
+        "requirement": "...с распределенной структурой данных. Знание современных трендов в области аналитики данных (Big <highlighttext>Data</highlighttext>, AI, ML). Сертификаты в области аналитики данных.",
+        "responsibility": "Управление командой аналитиков, бизнес-аналитиков, <highlighttext>data</highlighttext> <highlighttext>scientists</highlighttext> и разработчиков. Обеспечение соответствия процессов стандартам <highlighttext>Data</highlighttext> Governance и информационной безопасности. "
+      },
+      "contacts": null,
+      "schedule": {
+        "id": "fullDay",
+        "name": "Полный день"
+      },
+      "working_days": [],
+      "working_time_intervals": [],
+      "working_time_modes": [],
+      "accept_temporary": false,
+      "fly_in_fly_out_duration": [],
+      "work_format": [
+        {
+          "id": "ON_SITE",
+          "name": "На месте работодателя"
+        }
+      ],
+      "working_hours": [
+        {
+          "id": "HOURS_8",
+          "name": "8 часов"
+        }
+      ],
+      "work_schedule_by_days": [
+        {
+          "id": "FIVE_ON_TWO_OFF",
+          "name": "5/2"
+        }
+      ],
+      "night_shifts": false,
+      "professional_roles": [
+        {
+          "id": "157",
+          "name": "Руководитель отдела аналитики"
+        }
+      ],
+      "accept_incomplete_resumes": false,
+      "experience": {
+        "id": "between3And6",
+        "name": "От 3 до 6 лет"
+      },
+      "employment": {
+        "id": "full",
+        "name": "Полная занятость"
+      },
+      "employment_form": {
+        "id": "FULL",
+        "name": "Полная"
+      },
+      "internship": false,
+      "adv_response_url": null,
+      "is_adv_vacancy": false,
+      "adv_context": null
+    },
+    {
       "id": "120868238",
       "premium": false,
       "name": "Аналитик данных / Инженер данных/ Data Scientist / Data Analyst / Data engineer",
@@ -2152,132 +2549,9 @@
       "adv_context": null
     },
     {
-      "id": "120707501",
+      "id": "121108633",
       "premium": false,
-      "name": "Intern ML Engineer / Junior Data Scientist (Специалист МО)",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": {
-        "from": 100000,
-        "to": 140000,
-        "currency": "RUR",
-        "gross": true
-      },
-      "salary_range": {
-        "from": 100000,
-        "to": 140000,
-        "currency": "RUR",
-        "gross": true,
-        "mode": {
-          "id": "MONTH",
-          "name": "За месяц"
-        },
-        "frequency": {
-          "id": "TWICE_PER_MONTH",
-          "name": "Два раза в месяц"
-        }
-      },
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-28T13:37:43+0300",
-      "created_at": "2025-05-28T13:37:43+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120707501",
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120707501?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120707501",
-      "relations": [],
-      "employer": {
-        "id": "11988991",
-        "name": "Батенев Родион Евгеньевич",
-        "url": "https://api.hh.ru/employers/11988991",
-        "alternate_url": "https://hh.ru/employer/11988991",
-        "logo_urls": null,
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=11988991",
-        "accredited_it_employer": false,
-        "employer_rating": {
-          "total_rating": "0",
-          "reviews_count": null
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Базовое владение Python и инструментами разработки (Git). Знакомство с библиотеками scikit-learn, pandas, lightgbm и пр. Ключевые знания в области...",
-        "responsibility": "Участвовать в создании передовых сервисов и пилотных проектов в области анализа данных и машинного обучения — от первичного сбора данных и..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "remote",
-        "name": "Удаленная работа"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [
-        {
-          "id": "REMOTE",
-          "name": "Удалённо"
-        },
-        {
-          "id": "HYBRID",
-          "name": "Гибрид"
-        }
-      ],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": true,
-      "experience": {
-        "id": "noExperience",
-        "name": "Нет опыта"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "120815344",
-      "premium": false,
-      "name": "Data Scientist в трейдинг",
+      "name": "Data scientist NLP",
       "department": null,
       "has_test": false,
       "response_letter_required": false,
@@ -2295,111 +2569,10 @@
       "address": null,
       "response_url": null,
       "sort_point_distance": null,
-      "published_at": "2025-05-21T12:53:33+0300",
-      "created_at": "2025-05-21T12:53:33+0300",
+      "published_at": "2025-05-29T08:56:56+0300",
+      "created_at": "2025-05-29T08:56:56+0300",
       "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=120815344",
-      "show_logo_in_search": null,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/120815344?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/120815344",
-      "relations": [],
-      "employer": {
-        "id": "1304253",
-        "name": "Changellenge",
-        "url": "https://api.hh.ru/employers/1304253",
-        "alternate_url": "https://hh.ru/employer/1304253",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1025286.png",
-          "90": "https://img.hhcdn.ru/employer-logo/5721912.png",
-          "240": "https://img.hhcdn.ru/employer-logo/5721913.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1304253",
-        "accredited_it_employer": false,
-        "employer_rating": {
-          "total_rating": "3.8",
-          "reviews_count": 43
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Готов к переезду в Дубай. Получил высшее образование по научной, технической, инженерной и математической специальности. Имеешь опыт программирования от одного...",
-        "responsibility": "Анализировать алгоритмы и устранять внутренние ошибки. Строить системы мониторинга сделок. Торговать при помощи алгоритмов. Взаимодействовать с IT-департаментом при разработке..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [],
-      "working_hours": [
-        {
-          "id": "OTHER",
-          "name": "Другое"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "OTHER",
-          "name": "Другое"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "noExperience",
-        "name": "Нет опыта"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "121097246",
-      "premium": false,
-      "name": "Data Scientist (Модерации)",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-28T17:23:41+0300",
-      "created_at": "2025-05-28T17:23:41+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121097246",
+      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121108633",
       "branding": {
         "type": "MAKEUP",
         "tariff": null
@@ -2407,30 +2580,30 @@
       "show_logo_in_search": true,
       "show_contacts": false,
       "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/121097246?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/121097246",
+      "url": "https://api.hh.ru/vacancies/121108633?host=hh.ru",
+      "alternate_url": "https://hh.ru/vacancy/121108633",
       "relations": [],
       "employer": {
-        "id": "1429999",
-        "name": "Циан",
-        "url": "https://api.hh.ru/employers/1429999",
-        "alternate_url": "https://hh.ru/employer/1429999",
+        "id": "2748",
+        "name": "Ростелеком",
+        "url": "https://api.hh.ru/employers/2748",
+        "alternate_url": "https://hh.ru/employer/2748",
         "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1413087.png",
-          "90": "https://img.hhcdn.ru/employer-logo/7272008.png",
-          "240": "https://img.hhcdn.ru/employer-logo/7272009.png"
+          "original": "https://img.hhcdn.ru/employer-logo-original/592930.jpg",
+          "90": "https://img.hhcdn.ru/employer-logo/2812975.jpeg",
+          "240": "https://img.hhcdn.ru/employer-logo/2812976.jpeg"
         },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1429999",
-        "accredited_it_employer": true,
+        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2748",
+        "accredited_it_employer": false,
         "employer_rating": {
-          "total_rating": "4.4",
-          "reviews_count": 163
+          "total_rating": "3.6",
+          "reviews_count": 11581
         },
         "trusted": true
       },
       "snippet": {
-        "requirement": "Опыт: От 4х лет релевантного опыта на позиции DS в продуктовой компании. Опыт доведения ML-моделей до продакшена и...",
-        "responsibility": "Разработка моделей машинного обучения, направленных на борьбу с нарушениями правил площадки и недобросовесными пользователями (формализация и постановки задачи, сбор данных..."
+        "requirement": "Опыт работы в роли <highlighttext>Data</highlighttext> <highlighttext>scientist</highlighttext> от 2 лет. Работа с одним из фреймворков PyTorch/TensorFlow. Знание основных подходов для...",
+        "responsibility": "Виртуальный помощник на базе LLM. Генерация формального текста или шаблона задачи из свободного описания. Формирование саммари текстов. Построение RAG систем..."
       },
       "contacts": null,
       "schedule": {
@@ -2469,109 +2642,8 @@
       ],
       "accept_incomplete_resumes": false,
       "experience": {
-        "id": "between3And6",
-        "name": "От 3 до 6 лет"
-      },
-      "employment": {
-        "id": "full",
-        "name": "Полная занятость"
-      },
-      "employment_form": {
-        "id": "FULL",
-        "name": "Полная"
-      },
-      "internship": false,
-      "adv_response_url": null,
-      "is_adv_vacancy": false,
-      "adv_context": null
-    },
-    {
-      "id": "121084545",
-      "premium": false,
-      "name": "Data scientist (риск-моделирование)",
-      "department": null,
-      "has_test": false,
-      "response_letter_required": false,
-      "area": {
-        "id": "1",
-        "name": "Москва",
-        "url": "https://api.hh.ru/areas/1"
-      },
-      "salary": null,
-      "salary_range": null,
-      "type": {
-        "id": "open",
-        "name": "Открытая"
-      },
-      "address": null,
-      "response_url": null,
-      "sort_point_distance": null,
-      "published_at": "2025-05-28T14:00:54+0300",
-      "created_at": "2025-05-28T14:00:54+0300",
-      "archived": false,
-      "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=121084545",
-      "show_logo_in_search": null,
-      "show_contacts": false,
-      "insider_interview": null,
-      "url": "https://api.hh.ru/vacancies/121084545?host=hh.ru",
-      "alternate_url": "https://hh.ru/vacancy/121084545",
-      "relations": [],
-      "employer": {
-        "id": "67952",
-        "name": "Recruitment Boutique S.M.Art",
-        "url": "https://api.hh.ru/employers/67952",
-        "alternate_url": "https://hh.ru/employer/67952",
-        "logo_urls": {
-          "original": "https://img.hhcdn.ru/employer-logo-original/1394606.png",
-          "90": "https://img.hhcdn.ru/employer-logo/7198207.png",
-          "240": "https://img.hhcdn.ru/employer-logo/7198208.png"
-        },
-        "vacancies_url": "https://api.hh.ru/vacancies?employer_id=67952",
-        "accredited_it_employer": false,
-        "employer_rating": {
-          "total_rating": "5",
-          "reviews_count": 6
-        },
-        "trusted": true
-      },
-      "snippet": {
-        "requirement": "Высшее математическое/техническое образование. Хорошие знания в области теории вероятностей, математической статистики, алгоритмов машинного обучения. Владение одним из языков/инструментов...",
-        "responsibility": "Анализ данных для моделирования (подготовка, обработка, анализ качества). Участие в проработке архитектуры модели. Формирование выборок для моделирования. Выполнение всех этапов..."
-      },
-      "contacts": null,
-      "schedule": {
-        "id": "fullDay",
-        "name": "Полный день"
-      },
-      "working_days": [],
-      "working_time_intervals": [],
-      "working_time_modes": [],
-      "accept_temporary": false,
-      "fly_in_fly_out_duration": [],
-      "work_format": [],
-      "working_hours": [
-        {
-          "id": "HOURS_8",
-          "name": "8 часов"
-        }
-      ],
-      "work_schedule_by_days": [
-        {
-          "id": "FIVE_ON_TWO_OFF",
-          "name": "5/2"
-        }
-      ],
-      "night_shifts": false,
-      "professional_roles": [
-        {
-          "id": "165",
-          "name": "Дата-сайентист"
-        }
-      ],
-      "accept_incomplete_resumes": false,
-      "experience": {
-        "id": "between3And6",
-        "name": "От 3 до 6 лет"
+        "id": "between1And3",
+        "name": "От 1 года до 3 лет"
       },
       "employment": {
         "id": "full",
@@ -2587,8 +2659,8 @@
       "adv_context": null
     }
   ],
-  "found": 417,
-  "pages": 21,
+  "found": 424,
+  "pages": 22,
   "page": 0,
   "per_page": 20,
   "clusters": null,
