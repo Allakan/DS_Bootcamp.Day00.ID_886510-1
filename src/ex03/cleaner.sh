@@ -3,6 +3,7 @@
 head -n 1 ../ex02/hh_sorted.csv > hh_positions.csv
 tail -n +2 ../ex02/hh_sorted.csv | while IFS= read -r line; do
     every_line=$(echo "$line" | awk -F',' '
+        BEGIN {OFS=","}
         {
             name_content = substr($3, 2, length($3) - 2)
             name_part =""
